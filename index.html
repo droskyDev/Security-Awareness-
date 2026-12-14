@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10251f">
+<meta name="description" content="Una carta navideña con consejos para protegerte de las estafas digitales.">
+<title>Una carta navideña | Security Awareness</title>
+<style>
+:root{--bg:#10251f;--paper:#fff9ed;--ink:#25372f;--red:#a52f3b;--gold:#d6ad62;--green:#1c4939}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;color:#fff;font-family:Georgia,serif;background:radial-gradient(circle at 15% 15%,#285443 0,transparent 27%),radial-gradient(circle at 85% 85%,#6d2630 0,transparent 25%),var(--bg);display:grid;place-items:center;padding:28px 16px;overflow-x:hidden}
+.snow{position:fixed;inset:0;pointer-events:none;opacity:.55;background-image:radial-gradient(2px 2px at 20px 30px,#fff 98%,transparent),radial-gradient(1.5px 1.5px at 80px 90px,#fff 98%,transparent),radial-gradient(2px 2px at 140px 40px,#fff 98%,transparent);background-size:180px 140px;animation:snow 16s linear infinite}@keyframes snow{to{background-position:0 140px}}
+.wrap{width:min(100%,680px);position:relative}.eyebrow{text-align:center;letter-spacing:.22em;text-transform:uppercase;font:600 11px Arial,sans-serif;color:#e7c987;margin-bottom:18px}
+.card{background:var(--paper);color:var(--ink);border-radius:22px;padding:clamp(25px,6vw,52px);box-shadow:0 24px 80px #0007;position:relative;overflow:hidden;border:1px solid #e8d7b6}
+.card:before{content:"";position:absolute;inset:12px;border:1px solid #d9c59e;border-radius:14px;pointer-events:none}
+.cover{text-align:center;min-height:390px;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative}
+.ornament{font-size:44px;margin-bottom:14px}.cover h1{font-size:clamp(35px,8vw,57px);line-height:1.03;margin:0 0 16px;color:var(--green);font-weight:normal}.cover p{font:15px/1.6 Arial,sans-serif;color:#66746b;max-width:390px}
+button{border:0;border-radius:999px;padding:15px 25px;background:var(--red);color:white;font:700 14px Arial,sans-serif;letter-spacing:.04em;cursor:pointer;box-shadow:0 7px 18px #a52f3b44;margin-top:22px}button:hover{transform:translateY(-2px)}button:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+.hidden{display:none}.letter{position:relative;animation:reveal .7s ease both}@keyframes reveal{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}
+.kicker{font:700 11px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--red)}h2{font-size:clamp(29px,6vw,42px);font-weight:normal;color:var(--green);margin:10px 0 20px}.intro{font:16px/1.75 Arial,sans-serif}.joke{background:#f4ead7;border-left:4px solid var(--gold);padding:15px 17px;border-radius:0 12px 12px 0;font:700 15px/1.6 Arial,sans-serif;margin:22px 0}
+.tip{display:grid;grid-template-columns:42px 1fr;gap:13px;padding:16px 0;border-bottom:1px solid #e7ddca}.tip:last-of-type{border:0}.ico{width:38px;height:38px;border-radius:12px;background:#e9eee7;display:grid;place-items:center;font-size:20px}.tip h3{font:700 15px Arial,sans-serif;margin:2px 0 5px;color:var(--green)}.tip p{font:14px/1.55 Arial,sans-serif;margin:0;color:#58645c}
+.close{margin-top:25px;text-align:center;color:var(--green);font-size:21px;line-height:1.5}.sign{text-align:center;font:12px Arial,sans-serif;color:#7a8178;margin-top:22px}.back{display:block;margin:22px auto 0;background:var(--green);box-shadow:none}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+</style></head>
+<body><div class="snow" aria-hidden="true"></div><main class="wrap">
+<div class="eyebrow">✦ Security Awareness · Edición navideña ✦</div><section class="card">
+<div class="cover" id="cover"><div class="ornament">🎄 ✉️ 🎄</div><h1>¡Abre esta carta<br>con cuidado!</h1><p>Antes de abrir cualquier cosa que llegue a tu celular… asegúrate de saber de dónde viene.</p><button id="open">Abrir carta</button></div>
+<article class="letter hidden" id="letter"><div class="kicker">Una pequeña sorpresa navideña</div><h2>¡Era una trampa!</h2><p class="intro">Bueno… una trampa educativa. 😉 Si hiciste clic sin pensarlo, no te preocupes: justo de eso queremos hablar.</p>
+<div class="joke">En estas fiestas, no todo lo que llega envuelto en un bonito mensaje es un regalo. Algunas amenazas digitales también vienen disfrazadas.</div>
+<div class="tip"><div class="ico">📦</div><div><h3>¿Tu paquete está detenido?</h3><p>Desconfía de SMS o WhatsApps que exigen pagar o actualizar datos mediante un enlace. Consulta el envío desde la página o app oficial.</p></div></div>
+<div class="tip"><div class="ico">🎁</div><div><h3>Ofertas demasiado buenas</h3><p>Antes de comprar, revisa la dirección del sitio, sus datos de contacto y opiniones confiables. No te dejes presionar por la urgencia.</p></div></div>
+<div class="tip"><div class="ico">🎙️</div><div><h3>¿Una voz familiar pide dinero?</h3><p>La IA puede imitar voces. Cuelga y confirma por otro medio; acuerda una palabra familiar para emergencias.</p></div></div>
+<div class="tip"><div class="ico">🔐</div><div><h3>Tu código es solo tuyo</h3><p>Nunca compartas códigos de verificación, aunque alguien diga ser de soporte, un amigo o un familiar.</p></div></div>
+<div class="tip"><div class="ico">📱</div><div><h3>Piensa antes de escanear</h3><p>Un QR puede llevarte a una página falsa. Revisa el enlace que aparece antes de abrirlo y evita ingresar datos sensibles.</p></div></div>
+<p class="close">Detente. Verifica. Y después decide.<br><strong>¡Felices fiestas y una Navidad segura! ✨</strong></p><div class="sign">Un mensaje de concientización · Security Awareness</div><button class="back" id="back">Volver a la portada</button></article>
+</section></main>
+<script>
+const cover=document.getElementById('cover'),letter=document.getElementById('letter');
+document.getElementById('open').addEventListener('click',()=>{cover.classList.add('hidden');letter.classList.remove('hidden');window.scrollTo({top:0,behavior:'smooth'});});
+document.getElementById('back').addEventListener('click',()=>{letter.classList.add('hidden');cover.classList.remove('hidden');window.scrollTo({top:0,behavior:'smooth'});});
+</script></body></html>
